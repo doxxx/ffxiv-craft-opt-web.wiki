@@ -18,4 +18,6 @@ if lDiff > 15:
     levelFactor += 0.004858 * min(lDiff - 15, 10)
 if lDiff > 25:
     levelFactor += 0.000853 * min(lDiff - 25, 75)
+
+levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 ```
