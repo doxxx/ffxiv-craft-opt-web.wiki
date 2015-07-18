@@ -1,12 +1,13 @@
 # Heavensward Crafting Formulae
 
+## Crafter Level 51+
 **All formulae apply strictly to crafter levels 51+. No attempt has been made to round coefficients. Everything subject to more data becoming available.**
 
-## Effect of Craftsmanship on Progress
+### Effect of Craftsmanship on Progress
 ```python
 baseProg = 0.212514 * craftsmanship + 0.000445
 ```
-## Effect of Level on Progress for Lower Level Recipes
+### Effect of Level on Progress for Lower Level Recipes
 ```python
 levelFactor = 0
 if lDiff > 0: 
@@ -21,45 +22,45 @@ if lDiff > 25:
 levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 ```
 
-## Effect of Ingenuity and Ingenuity II on Level Difference for Recipes below Crafter Level
+### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes below Crafter Level
 ```python
 lDiff = cLvl - rLvl
 lDiff = lDiff + 17    # Ingenuity
 lDiff = lDiff + 20    # Ingenuity II
 ```
 
-## Effect of Level on Progress for Higher Level Recipes
-```python
+### Effect of Level on Progress for Higher Level Recipes
+```
 Work in progress...
 ```
 
-## Effect of Ingenuity and Ingenuity II on Level Difference for Recipes above Crafter Level
-```python
+### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes above Crafter Level
+```
 Work in progress...
 ```
 
-## Effect of Control on Quality
-```python
+### Effect of Control on Quality
+```
 Work in progress...
 ```
 
-## Effect of Level on Quality for Lower Level Recipes
-```python
+### Effect of Level on Quality for Lower Level Recipes
+```
 Work in progress... Probably zero... Probably... >_>
 ```
 
-## Effect of Ingenuity and Ingenuity II on Level Difference for Recipes below Crafter Level for Quality
-```python
+### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes below Crafter Level for Quality
+```
 Work in progress...
 ```
 
-## Effect of Level on Quality for Higher Level Recipes
-```python
+### Effect of Level on Quality for Higher Level Recipes
+```
 Work in progress...
 ```
 
-## Effect of Ingenuity and Ingenuity II on Level Difference for Recipes above Crafter Level for Quality
-```python
+### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes above Crafter Level for Quality
+```
 Work in progress...
 ```
 
