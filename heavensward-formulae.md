@@ -7,7 +7,6 @@
 baseProg = 0.212514 * craftsmanship + 0.000445
 ```
 ## Effect of Level on Progress for Lower Level Recipes
-
 ```python
 levelFactor = 0
 if lDiff > 0: 
@@ -22,9 +21,45 @@ if lDiff > 25:
 levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 ```
 
-## Effect of Ingenuity and IngenuityII on Level Difference for Recipes below Crafter Level
+## Effect of Ingenuity and Ingenuity II on Level Difference for Recipes below Crafter Level
 ```python
 lDiff = cLvl - rLvl
 lDiff = lDiff + 17    # Ingenuity
-lDiff = lDiff + 20    # IngenuityII
+lDiff = lDiff + 20    # Ingenuity II
 ```
+
+## Effect of Level on Progress for Higher Level Recipes
+```python
+Work in progress...
+```
+
+## Effect of Ingenuity and Ingenuity II on Level Difference for Recipes above Crafter Level
+```python
+Work in progress...
+```
+
+## Effect of Control on Quality
+```python
+Work in progress...
+```
+
+## Effect of Level on Quality for Lower Level Recipes
+```python
+Work in progress... Probably zero... Probably... >_>
+```
+
+## Effect of Ingenuity and Ingenuity II on Level Difference for Recipes below Crafter Level for Quality
+```python
+Work in progress...
+```
+
+## Effect of Level on Quality for Higher Level Recipes
+```python
+Work in progress...
+```
+
+## Effect of Ingenuity and Ingenuity II on Level Difference for Recipes above Crafter Level for Quality
+```python
+Work in progress...
+```
+
