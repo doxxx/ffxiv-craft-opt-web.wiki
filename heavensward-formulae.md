@@ -1,5 +1,24 @@
 # Heavensward Crafting Formulae
 
+## Crafter and Recipe Levels
+
+Crafter and recipe levels for the new recipes appear to be based on the table found in the [Desynthesis Leveling and Endgame Guide](http://forum.square-enix.com/ffxiv/threads/181498-Desynthesis-Endgame-Guide) thread. Replicated here for convenience.
+
+Level         | Effective Level 
+------------- | ----------------
+51            | 115/120<sup>*</sup>         
+52            | 125             
+53            | 130             
+54            | 133             
+55            | 136             
+56            | 139             
+57            | 142             
+58            | 145             
+59            | 148             
+60            | 150             
+
+<sup>*</sup>115 for recipes with 169 or 339 difficulty. 120 for everything else.
+
 ## Crafter Level 51+
 **All formulae apply strictly to crafter levels 51+. No attempt has been made to round coefficients. Everything subject to more data becoming available.**
 
@@ -63,4 +82,3 @@ Work in progress...
 ```
 Work in progress...
 ```
-
