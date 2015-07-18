@@ -25,6 +25,6 @@ levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 ## Effect of Ingenuity and IngenuityII on Level Difference for Recipes below Crafter Level
 ```python
 lDiff = cLvl - rLvl
-ing1LDiff = lDiff + 17
-ing2LDiff = lDiff + 20
+lDiff = lDiff + 17    # Ingenuity
+lDiff = lDiff + 20    # IngenuityII
 ```
