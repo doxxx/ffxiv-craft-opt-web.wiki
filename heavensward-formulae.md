@@ -24,7 +24,7 @@ Level         | Effective Level
 
 ### Effect of Craftsmanship on Progress
 ```python
-baseProg = 0.212514 * craftsmanship + 0
+baseProg = 0.211924 * craftsmanship + 0
 ```
 ### Effect of Level on Progress for Lower Level Recipes
 ```python
