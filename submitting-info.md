@@ -1,0 +1,21 @@
+# Submitting Info
+
+## Data Format
+
+Please share your results as a comment or link to a Youtube video, whichever is easiest, provided you display the following information somehow:
+
+Label           | Info
+----------------| ----
+Class Level     | 54    
+Craftsmanship   | 531   
+Control         | 520   
+Recipe          | Dhalmel Leather 
+Recipe Level    | 54    
+Action          | Byregots Blessing: 3102 
+Notes           | IQstacks: 7, Innovation, Great Strides, Excellent 
+
+## List of Requested Experiments
+
+* Even level synths with and without Ingenuity 1/2.
+* Higher level synths with and without Ingenuity 1/2.
+* Level 60 1-star recipes
