@@ -30,13 +30,13 @@ baseProg = 0.212514 * craftsmanship + 0
 ```python
 levelFactor = 0
 if lDiff > 0: 
-    levelFactor += 0.049782 * min(lDiff,5)
+    levelFactor += 0.050663 * min(lDiff,5)
 if lDiff > 5:
-    levelFactor += 0.020684 * min(lDiff - 5, 10)
+    levelFactor += 0.020623 * min(lDiff - 5, 10)
 if lDiff > 15:
-    levelFactor += 0.009599 * min(lDiff - 15, 5)
+    levelFactor += 0.009684 * min(lDiff - 15, 5)
 if lDiff > 20:
-    levelFactor += 0.000724 * min(lDiff - 20, 100)
+    levelFactor += 0.000726 * min(lDiff - 20, 100)
 
 levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 ```
