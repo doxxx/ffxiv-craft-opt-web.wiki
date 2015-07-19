@@ -24,7 +24,7 @@ Level         | Effective Level
 
 ### Effect of Craftsmanship on Progress
 ```python
-baseProg = 0.212514 * craftsmanship + 0.000445
+baseProg = 0.212514 * craftsmanship + 0
 ```
 ### Effect of Level on Progress for Lower Level Recipes
 ```python
@@ -43,6 +43,7 @@ levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes below Crafter Level
 ```python
+# Work in progress
 lDiff = cLvl - rLvl
 lDiff = lDiff + 14    # Ingenuity
 lDiff = lDiff + 16    # Ingenuity II
