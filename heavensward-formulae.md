@@ -73,14 +73,10 @@ baseQualityIncr = -3.20558 * control^4 + 1.01831E-07 * control^3 + ...
 ```
 
 ### Effect of Level on Quality for Lower Level Recipes
-```
 No effect of lDiff on quality for lower level recipes
-```
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes below Crafter Level for Quality
-```
 No effect of lDiff on quality for lower level recipes
-```
 
 ### Effect of Level on Quality for Higher Level Recipes
 ```python
@@ -89,6 +85,4 @@ levelAdjustedBaseQualityIncr = (1 + levelFactor) * baseQualityIncr
 ```
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes above Crafter Level for Quality
-```
 Both Ingenuity and Ingenuity 2 seem to remove the effect of the level penalty entirely.
-```
