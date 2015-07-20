@@ -50,7 +50,7 @@ lDiff = lDiff + 16    # Ingenuity II
 ```
 
 ### Effect of Level on Progress for Higher Level Recipes
-```
+```python
 levelFactor = 0
 if lDiff < 0: 
     levelFactor += 0.0811687 * max(lDiff, -5)
@@ -82,7 +82,7 @@ No effect of lDiff on quality for lower level recipes
 ```
 
 ### Effect of Level on Quality for Higher Level Recipes
-```
+```python
 levelFactor = 0.0413062
 levelAdjustedBaseQualityIncr = (1 + levelFactor) * baseQualityIncr 
 ```
