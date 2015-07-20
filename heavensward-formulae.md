@@ -51,7 +51,13 @@ lDiff = lDiff + 16    # Ingenuity II
 
 ### Effect of Level on Progress for Higher Level Recipes
 ```
-Work in progress...
+levelFactor = 0
+if lDiff < 0: 
+    levelFactor += 0.0811687 * max(lDiff, -5)
+if lDiff < -5:
+    levelFactor += 0.0439305 * max(lDiff - (-5), -1)    # Penalty appears to be capped at -6 for now
+
+levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 ```
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes above Crafter Level
@@ -61,25 +67,27 @@ Work in progress...
 
 ### Effect of Control on Quality
 ```python
-qualIncr = -3.20558 * control^4 + 1.01831E-07 * control^3 - 7.88982E-05 * control^2 + 0.388501 * control + 24.8549 
+baseQualityIncr = -3.20558 * control^4 + 1.01831E-07 * control^3 + ...
+        - 7.88982E-05 * control^2 + 0.388501 * control + 24.8549 
 ```
 
 ### Effect of Level on Quality for Lower Level Recipes
 ```
-Work in progress... Probably zero... Probably... >_>
+No effect of lDiff on quality for lower level recipes
 ```
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes below Crafter Level for Quality
 ```
-Work in progress...
+No effect of lDiff on quality for lower level recipes
 ```
 
 ### Effect of Level on Quality for Higher Level Recipes
 ```
-Work in progress...
+levelFactor = 0.0413062
+levelAdjustedBaseQualityIncr = (1 + levelFactor) * baseQualityIncr 
 ```
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes above Crafter Level for Quality
 ```
-Work in progress...
+Both Ingenuity and Ingenuity 2 seem to remove the effect of the level penalty entirely.
 ```
