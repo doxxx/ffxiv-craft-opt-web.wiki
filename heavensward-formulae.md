@@ -60,8 +60,8 @@ Work in progress...
 ```
 
 ### Effect of Control on Quality
-```
-Work in progress...
+```python
+qualIncr = -3.20558 * control^4 + 1.01831E-07 * control^3 - 7.88982E-05 * control^2 + 0.388501 * control + 24.8549 
 ```
 
 ### Effect of Level on Quality for Lower Level Recipes
