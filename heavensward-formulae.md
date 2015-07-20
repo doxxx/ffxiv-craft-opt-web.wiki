@@ -73,10 +73,10 @@ baseQualityIncr = -3.20558E-11 * control^4 + 1.01831E-07 * control^3 + ...
 ```
 
 ### Effect of Level on Quality for Lower Level Recipes
-No effect of lDiff on quality for lower level recipes
+No effect of 'lDiff' on quality for lower level recipes
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes below Crafter Level for Quality
-No effect of lDiff on quality for lower level recipes
+No effect of 'lDiff' on quality for lower level recipes
 
 ### Effect of Level on Quality for Higher Level Recipes
 ```python
