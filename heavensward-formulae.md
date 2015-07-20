@@ -51,11 +51,12 @@ lDiff = lDiff + 16    # Ingenuity II
 
 ### Effect of Level on Progress for Higher Level Recipes
 ```python
+# Level difference penalty appears to be capped at -6 for now
 levelFactor = 0
 if lDiff < 0: 
     levelFactor += 0.0811687 * max(lDiff, -5)
 if lDiff < -5:
-    levelFactor += 0.0439305 * max(lDiff - (-5), -1)    # Penalty appears to be capped at -6 for now
+    levelFactor += 0.0439305 * max(lDiff - (-5), -1)    
 
 levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 ```
