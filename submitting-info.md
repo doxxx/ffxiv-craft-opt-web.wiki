@@ -16,6 +16,6 @@ Notes           | IQstacks: 7, Innovation, Great Strides, Excellent
 
 ## List of Requested Experiments
 
-* Even level synths with and without Ingenuity 1/2.
-* Higher level synths with and without Ingenuity 1/2.
-* Level 60 1-star recipes
+* Even level synths with and without Ingenuity 1 & 2 at levels 51, 55, 56, 57, 58 and 59.
+* Higher level synths with and without Ingenuity 1 & 2.
+* Level 60 1-star recipes.
