@@ -30,13 +30,13 @@ baseProg = 0.217259 * craftsmanship - 2.28045
 ```python
 levelFactor = 0
 if lDiff > 0: 
-    levelFactor += 0.0507467 * min(lDiff,5)
+    levelFactor += 0.050504* min(lDiff,5)
 if lDiff > 5:
-    levelFactor += 0.0204540 * min(lDiff - 5, 10)
+    levelFactor += 0.020336 * min(lDiff - 5, 10)
 if lDiff > 15:
-    levelFactor += 0.0110203 * min(lDiff - 15, 5)
+    levelFactor += 0.010312* min(lDiff - 15, 5)
 if lDiff > 20:
-    levelFactor += 6.80907e-04 * min(lDiff - 20, 100)
+    levelFactor += 6.6386e-04 * min(lDiff - 20, 100)
 
 levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 ```
@@ -54,9 +54,9 @@ lDiff = lDiff + 16    # Ingenuity II
 # Level difference penalty appears to be capped at -6 for now
 levelFactor = 0
 if lDiff < 0: 
-    levelFactor += 0.0811687 * max(lDiff, -5)
+    levelFactor += 0.080554 * max(lDiff, -5)
 if lDiff < -5:
-    levelFactor += 0.0439305 * max(lDiff - (-5), -1)    
+    levelFactor += 0.04879 * max(lDiff - (-5), -1)    
 
 levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 ```
