@@ -86,3 +86,6 @@ levelAdjustedBaseQualityIncr = (1 + levelFactor) * baseQualityIncr
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes above Crafter Level for Quality
 Both Ingenuity and Ingenuity 2 seem to remove the effect of the level penalty entirely.
+
+## Other Remarks
+* Muscle Memory is `0.33 * Difficulty`, not `Difficulty/3`.
