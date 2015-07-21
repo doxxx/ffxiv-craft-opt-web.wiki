@@ -88,4 +88,5 @@ levelAdjustedBaseQualityIncr = (1 + levelFactor) * baseQualityIncr
 Both Ingenuity and Ingenuity 2 seem to remove the effect of the level penalty entirely.
 
 ## Other Remarks
+* Name of Element + Brand of Element is `3.00 * LevelAdjustedBaseProgress` when progress is 0/###.
 * Muscle Memory is `0.33 * Difficulty`, not `Difficulty/3`.
