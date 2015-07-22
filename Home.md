@@ -2,4 +2,4 @@ Welcome to the ffxiv-craft-opt-web wiki!
 
 [[Heavensward Formulae|heavensward-formulae]]
 
-[[Requested Information|submitting-info]]
+[[Submitting Info/Requested Information|submitting-info]]
