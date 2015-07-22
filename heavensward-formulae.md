@@ -60,7 +60,7 @@ levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes above Crafter Level
 ```python
-if Ingenuity1 == True && lDiff < -6:
+if Ingenuity1 == True && lDiff == -6:
     lDiff = -3
 ```
 
