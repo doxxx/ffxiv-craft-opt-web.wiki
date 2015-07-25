@@ -73,6 +73,10 @@ baseQualityIncr = -3.20558E-11 * control^4 + 1.01831E-07 * control^3 + ...
 ### Effect of Recipe Level on Quality for Even Level Recipes
 Higher level recipes produce lower quality gains for same effective control and multipliers.
 It is not related to the difference between crafter and recipe level as evidenced by:
+Recipe                         | CLvl | RLvl | IQStacks| AMult| CMult| Inno| GS | ActQ| Ing1| Ing2| Difficulty 
+------------------------------ |----|----|-----|---|---|---|---|---|-----|---|---|----  
+Titanium Cross Pein Hammer_291 | 55 | 55 | 470 | 1 | 1 | 1 | 0 | 0 | 198 | 0 | 0 | 697 
+Dhalmel Leather_222            | 54 | 54 | 470 | 1 | 1 | 1 | 0 | 0 | 199 | 0 | 0 | 320
 
 ### Effect of Level Difference on Quality for Lower Level Recipes
 No effect of `lDiff` on quality for lower level recipes
