@@ -70,7 +70,11 @@ baseQualityIncr = -3.20558E-11 * control^4 + 1.01831E-07 * control^3 + ...
         - 7.88982E-05 * control^2 + 0.388501 * control + 24.8549 
 ```
 
-### Effect of Level on Quality for Lower Level Recipes
+### Effect of Recipe Level on Quality for Even Level Recipes
+Higher level recipes produce lower quality gains for same effective control and multipliers.
+It is not related to the difference between crafter and recipe level as evidenced by:
+
+### Effect of Level Difference on Quality for Lower Level Recipes
 No effect of `lDiff` on quality for lower level recipes
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes below Crafter Level for Quality
