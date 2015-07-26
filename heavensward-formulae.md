@@ -49,11 +49,11 @@ baseProg = 0.217259 * craftsmanship - 2.28045
 ```python
 levelFactor = 0
 if lDiff > 0: 
-    levelFactor += 0.050504* min(lDiff,5)
+    levelFactor += 0.050504 * min(lDiff,5)
 if lDiff > 5:
     levelFactor += 0.020336 * min(lDiff - 5, 10)
 if lDiff > 15:
-    levelFactor += 0.010312* min(lDiff - 15, 5)
+    levelFactor += 0.010312 * min(lDiff - 15, 5)
 if lDiff > 20:
     levelFactor += 6.6386e-04 * min(lDiff - 20, 100)
 
