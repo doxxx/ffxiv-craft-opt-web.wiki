@@ -19,6 +19,24 @@ Level         | Effective Level
 
 <sup>*</sup>115 for recipes with 169 or 339 difficulty. 120 for everything else.
 
+## Ingenuity 1 and Ingenuity 2
+
+For now I am subscribing to the theory that Ingenuity 1 and 2 modify the effective recipe level, and the `lDiff` is calculated as the difference between the effective crafter level and the modified effective recipe level with maximum and minimum caps on the benefit (or penalty). 
+
+RLevel | Ing1 | Ing2 
+-------|------|------
+51     | 100  | 100
+52     | 100  | 100
+53     | 110  | 110
+54     | 110  | 110
+55     | 110  | 110
+56     | 124  | 124
+57     | 129.5  | 129.5
+58     | 134.5  | 133
+59     | 139  | 136
+60     | 140  | 139
+60*    | 151  | 150
+
 ## Crafter Level 51+
 **All formulae apply strictly to crafter levels 51+. No attempt has been made to round coefficients. Everything subject to more data becoming available.**
 
@@ -42,8 +60,9 @@ levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 ```
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes below Crafter Level
-```
-# Everything you know is wrong. :(
+```python
+lDiff = effCLvl - modEffRLvl    # See table above for moddEffRlvl
+lDiff = min(lDiff, 20)
 ```
 
 ### Effect of Level on Progress for Higher Level Recipes
@@ -60,8 +79,8 @@ levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes above Crafter Level
 ```python
-if Ingenuity1 == True && lDiff == -6:
-    lDiff = -3
+lDiff = effCLvl - modEffRLvl    # See table above for moddEffRlvl
+lDiff = max(min(lDiff, 20),-5)
 ```
 
 ### Effect of Control on Quality
