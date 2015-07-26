@@ -21,7 +21,7 @@ Level         | Effective Level
 
 ## Ingenuity 1 and Ingenuity 2
 
-For now I am subscribing to the theory that Ingenuity 1 and 2 modify the effective recipe level, and the `lDiff` is calculated as the difference between the effective crafter level and the modified effective recipe level with maximum and minimum caps on the benefit (or penalty). 
+For now I am subscribing to the theory that Ingenuity 1 and 2 modify the effective recipe level, and the `lDiff` is calculated as the difference between the effective crafter level and the modified effective recipe level with caps on the benefit (or penalty). 
 
 RLevel | Ing1 | Ing2 
 -------|------|------
