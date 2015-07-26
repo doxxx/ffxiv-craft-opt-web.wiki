@@ -23,7 +23,8 @@ Level         | Effective Level
 
 For now I am subscribing to the theory that Ingenuity 1 and 2 modify the effective recipe level, and the `lDiff` is calculated as the difference between the effective crafter level and the modified effective recipe level with caps on the benefit (or penalty). 
 
-RLevel | Ing1 | Ing2 
+
+RLevel | Ing1 `modEffRLvl` | Ing2 `modEffRLvl`
 -------|------|------
 51     | 100  | 100
 52     | 100  | 100
@@ -61,7 +62,7 @@ levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes below Crafter Level
 ```python
-lDiff = effCLvl - modEffRLvl    # See table above for moddEffRlvl
+lDiff = effCLvl - modEffRLvl    # See table above for modEffRlvl
 lDiff = min(lDiff, 20)
 ```
 
@@ -79,7 +80,7 @@ levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes above Crafter Level
 ```python
-lDiff = effCLvl - modEffRLvl    # See table above for moddEffRlvl
+lDiff = effCLvl - modEffRLvl    # See table above for modEffRlvl
 lDiff = max(min(lDiff, 20),-5)
 ```
 
