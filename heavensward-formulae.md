@@ -21,8 +21,7 @@ Level         | Effective Level
 
 ## Ingenuity 1 and Ingenuity 2
 
-For now I am subscribing to the theory that Ingenuity 1 and 2 modify the effective recipe level, and the `lDiff` is calculated as the difference between the effective crafter level and the modified effective recipe level with caps on the benefit (or penalty). 
-
+For now I am subscribing to the theory that Ingenuity 1 and 2 modify the effective recipe level, and the `lDiff` is calculated as the difference between the effective crafter level and the modified effective recipe level with caps on the benefit (or penalty). See respective sections below.
 
 RLevel | Ing1 `modEffRLvl` | Ing2 `modEffRLvl`
 -------|------|------
@@ -86,8 +85,7 @@ lDiff = max(min(lDiff, 20),-5)
 
 ### Effect of Control on Quality
 ```python
-baseQualityIncr = -3.20558E-11 * control^4 + 1.01831E-07 * control^3 + ...
-        - 7.88982E-05 * control^2 + 0.388501 * control + 24.8549 
+baseQualityIncr = 3.38494E-05 * control^2 + 0.338692 * control + 33.2217 
 ```
 
 ### Effect of Recipe Level on Quality for Even Level Recipes
@@ -99,6 +97,10 @@ Recipe                         | CLvl | RLvl | Control | IQStacks| AMult| CMult|
 Titanium Cross Pein Hammer_291 | 55 | 55 | 470 | 1 | 1 | 1 | 0 | 0 | 198 | 0 | 0 | 697 
 Dhalmel Leather_222            | 54 | 54 | 470 | 1 | 1 | 1 | 0 | 0 | 199 | 0 | 0 | 320
 
+```python
+rLvlAdjQualIncr = baseQualityIncr * (1 + 3.42807E-4 * (115 - EffRLvl))
+```
+
 ### Effect of Level Difference on Quality for Lower Level Recipes
 No effect of `lDiff` on quality for lower level recipes
 
@@ -107,8 +109,8 @@ No effect of `lDiff` on quality for lower level recipes
 
 ### Effect of Level on Quality for Higher Level Recipes
 ```python
-levelFactor = 0.0413062
-levelAdjustedBaseQualityIncr = (1 + levelFactor) * baseQualityIncr 
+levelFactor = 0.0407512
+levelAdjustedBaseQualityIncr = (1 + levelFactor) * rLvlAdjQualIncr 
 ```
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes above Crafter Level for Quality
