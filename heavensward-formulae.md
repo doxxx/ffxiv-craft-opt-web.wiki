@@ -42,19 +42,19 @@ RLevel | Ing1 `modEffRLvl` | Ing2 `modEffRLvl`
 
 ### Effect of Craftsmanship on Progress
 ```python
-baseProg = 0.217259 * craftsmanship - 2.28045
+baseProg = 0.216733 * craftsmanship - 2.12243
 ```
 ### Effect of Level on Progress for Lower Level Recipes
 ```python
 levelFactor = 0
 if lDiff > 0: 
-    levelFactor += 0.050504 * min(lDiff,5)
+    levelFactor += 0.0511341 * min(lDiff,5)
 if lDiff > 5:
-    levelFactor += 0.020336 * min(lDiff - 5, 10)
+    levelFactor += 0.0200853 * min(lDiff - 5, 10)
 if lDiff > 15:
-    levelFactor += 0.010312 * min(lDiff - 15, 5)
+    levelFactor += 0.0104176 * min(lDiff - 15, 5)
 if lDiff > 20:
-    levelFactor += 6.6386e-04 * min(lDiff - 20, 100)
+    levelFactor += 6.68438e-04 * min(lDiff - 20, 100)
 
 levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 ```
@@ -72,7 +72,7 @@ levelFactor = 0
 if lDiff < 0: 
     levelFactor += 0.080554 * max(lDiff, -5)
 if lDiff < -5:
-    levelFactor += 0.04879 * max(lDiff - (-5), -1)    
+    levelFactor += 0.0487896 * max(lDiff - (-5), -1)    
 
 levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 ```
