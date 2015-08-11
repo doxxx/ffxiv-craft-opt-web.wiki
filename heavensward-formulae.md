@@ -4,9 +4,9 @@
 
 Crafter and recipe levels for the new recipes appear to be based on the table found in the [Desynthesis Leveling and Endgame Guide](http://forum.square-enix.com/ffxiv/threads/181498-Desynthesis-Endgame-Guide) thread. Replicated here for convenience.
 
-Level         | Effective Level 
+Crafter Level | Effective Level 
 ------------- | ----------------
-51            | 115/120<sup>*</sup>         
+51            | 120
 52            | 125             
 53            | 130             
 54            | 133             
@@ -17,25 +17,27 @@ Level         | Effective Level
 59            | 148             
 60            | 150             
 
-<sup>*</sup>115 for recipes with 169 or 339 difficulty. 120 for everything else.
-
 ## Ingenuity 1 and Ingenuity 2
 
 For now I am subscribing to the theory that Ingenuity 1 and 2 modify the effective recipe level, and the `lDiff` is calculated as the difference between the effective crafter level and the modified effective recipe level with caps on the benefit (or penalty). See respective sections below.
 
-RLevel | Ing1 `modEffRLvl` | Ing2 `modEffRLvl`
--------|------|------
-51     | 100  | 100
-52     | 100  | 100
-53     | 110  | 110
-54     | 110  | 110
-55     | 110  | 110
-56     | 124  | 124
-57     | 129.5  | 129.5
-58     | 134.5  | 133
-59     | 139  | 136
-60     | 140  | 139
-60*    | 151  | 150
+RLevel | Base | Ing1 `modEffRLvl` | Ing2 `modEffRLvl`
+-------|------|------|------
+51     | 115/120 <sup>*</sup> | 100  | 100
+52     | 125  | 100  | 100
+53     | 130  | 110  | 110
+54     | 133  | 110  | 110
+55     | 136  | 110  | 110
+56     | 139  | 124  | 124
+57     | 142  | 129.5  | 129.5
+58     | 145  | 134.5  | 133
+59     | 148  | 139  | 136
+60     | 150  | 140  | 139
+60*    | 160  | 151  | 150
+60**   | 170  |      | 151.15
+60***  | 180  |      | 
+
+<sup>*</sup>115 for recipes with 169 or 339 difficulty. 120 for everything else.
 
 ## Crafter Level 51+
 **All formulae apply strictly to crafter levels 51+. No attempt has been made to round coefficients. Everything subject to more data becoming available.**
