@@ -109,12 +109,21 @@ No effect of `lDiff` on quality for lower level recipes
 
 ### Effect of Level on Quality for Higher Level Recipes
 ```python
-levelFactor = 0.0407512
+# Level difference penalty appears to be capped at -6 for now
+levelFactor = 0
+if lDiff < 0: 
+    levelFactor += 0.0400267 * max(lDiff, -3)
+if lDiff < -3:
+    levelFactor += 0.0451309 * max(lDiff - (-3), -3)    
+
 levelAdjustedBaseQualityIncr = (1 + levelFactor) * rLvlAdjQualIncr 
 ```
 
 ### Effect of Ingenuity and Ingenuity II on Level Difference for Recipes above Crafter Level for Quality
-Both Ingenuity and Ingenuity 2 seem to remove the effect of the level penalty entirely.
+```python
+lDiff = effCLvl - modEffRLvl    # See table above for modEffRlvl
+lDiff = max(min(lDiff, 0),-6)
+```
 
 ## Other Remarks
 * Name of Element + Brand of Element is `3.00 * LevelAdjustedBaseProgress` when progress is 0.
