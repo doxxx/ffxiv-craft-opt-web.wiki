@@ -73,9 +73,9 @@ lDiff = min(lDiff, 20)
 # Level difference penalty appears to be capped at -6 for now
 levelFactor = 0
 if lDiff < 0: 
-    levelFactor += 0.804561 * max(lDiff, -5)
+    levelFactor += 0.0807176 * max(lDiff, -5)
 if lDiff < -5:
-    levelFactor += 0.0505185 * max(lDiff - (-5), -1)    
+    levelFactor += 0.0525673 * max(lDiff - (-5), -1)    
 
 levelAdjustedBaseProg = (1 + levelFactor) * baseProg
 ```
