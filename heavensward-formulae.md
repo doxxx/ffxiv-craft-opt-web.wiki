@@ -45,7 +45,7 @@ RLevel | Base | Ing1 `modEffRLvl` | Ing2 `modEffRLvl`
 ### Effect of Craftsmanship on Progress
 <strike>baseProg = 0.216733 * craftsmanship - 2.12243</strike>
 ```python
-baseProg = 2.09860E-05 * craftsmanship^2 + 0.196184258 * craftsmanship + 2.684516131
+baseProg = 2.09860E-05 * craft^2 + 0.196184258 * craft + 2.684516131
 ```
 ### Effect of Level on Progress for Lower Level Recipes
 ```python
