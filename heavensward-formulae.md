@@ -101,7 +101,7 @@ Titanium Cross Pein Hammer_291 | 55 | 55 | 470 | 1 | 1 | 1 | 0 | 0 | 198 | 0 | 0
 Dhalmel Leather_222            | 54 | 54 | 470 | 1 | 1 | 1 | 0 | 0 | 199 | 0 | 0 | 320
 
 ```python
-rLvlAdjQualIncr = baseQualityIncr * (1 + 3.37576E-4 * (115 - EffRLvl))
+rLvlAdjQualIncr = baseQualityIncr * (1 + 3.37610-4 * (115 - EffRLvl))
 ```
 
 ### Effect of Level Difference on Quality for Lower Level Recipes
