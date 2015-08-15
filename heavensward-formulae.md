@@ -88,7 +88,7 @@ lDiff = max(min(lDiff, 20),-5)
 
 ### Effect of Control on Quality
 ```python
-baseQualityIncr = 3.38494E-05 * control^2 + 0.338692 * control + 33.2217 
+baseQualityIncr = 3.37576E-05 * control^2 + 0.338835 * control + 33.1305 
 ```
 
 ### Effect of Recipe Level on Quality for Even Level Recipes
@@ -101,7 +101,7 @@ Titanium Cross Pein Hammer_291 | 55 | 55 | 470 | 1 | 1 | 1 | 0 | 0 | 198 | 0 | 0
 Dhalmel Leather_222            | 54 | 54 | 470 | 1 | 1 | 1 | 0 | 0 | 199 | 0 | 0 | 320
 
 ```python
-rLvlAdjQualIncr = baseQualityIncr * (1 + 3.42807E-4 * (115 - EffRLvl))
+rLvlAdjQualIncr = baseQualityIncr * (1 + 3.37610E-4 * (115 - EffRLvl))
 ```
 
 ### Effect of Level Difference on Quality for Lower Level Recipes
